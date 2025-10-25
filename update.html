@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .active {
+            text-decoration: underline;
+            color: rgb(229, 229, 25);
+        }
+         a:hover{
+            color: rgb(209, 209, 27);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav
+            class="bg-linear-to-r from-sky-500 via-gray-800 to-indigo-900 flex flex-row  w-100vh h-20 align-center items-center justify-center gap-50 text-white text-xl">
+            <a href="./index.html" class="">
+                <h1>View</h1>
+            </a>
+            <a href="" class="active">
+                <h1>update</h1>
+            </a>
+        </nav>
+    </header>
+
+    <section class="mt-15 ml-10">
+        <h1 class="text-3xl font-mono font-semibold ">Add Data:</h1>
+        <div class="addData mt-5">
+            <form class="flex flex-row gap-10">
+                <div><label class="block mb-1 text-gray-700">Brand</label>
+                    <input type="text" id="brand"
+                        class="w-50 px-3 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500" />
+                </div>
+                <div><label class="block mb-1 text-gray-700">Model</label>
+                    <input type="text" id="model"
+                        class="w-50 px-3 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500" />
+                </div>
+                <div><label class="block mb-1 text-gray-700">year</label>
+                    <input type="text" id="year"
+                        class="w-50 px-3 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500" />
+                </div>
+                <div><label class="block mb-1 text-gray-700">Engine-type</label>
+                    <input type="text" id="engine-type"
+                        class="w-50 px-3 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500" />
+                </div>
+
+                <button type="submit"
+                    class="w-20 h-9 mt-8 bg-blue-600 text-white py-2 rounded hover:bg-blue-700 transition duration-200"
+                    onclick="obj.add()">
+                    ADD
+                </button>
+
+
+            </form>
+        </div>
+
+        <h1 class="text-3xl font-mono font-semibold mt-15 ">Update Data:</h1>
+        <div class="addData my-5 mb-10">
+            <form class="flex flex-row gap-10">
+                <div><label class="block mb-1 text-gray-700">SL.NO</label>
+                    <input type="text" id="sl_update"
+                        class="w-52 px-3 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+                        placeholder="Enter the SL.no To update" />
+                </div>
+
+                <div><label class="block mb-1 text-gray-700">Brand</label>
+                    <input type="text" id="brand_update"
+                        class="w-50 px-3 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500" />
+                </div>
+
+                <div><label class="block mb-1 text-gray-700">Model</label>
+                    <input type="text" id="model_update"
+                        class="w-50 px-3 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500" />
+                </div>
+                <div><label class="block mb-1 text-gray-700">year</label>
+                    <input type="text" id="year_update"
+                        class="w-50 px-3 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500" />
+                </div>
+                <div><label class="block mb-1 text-gray-700">Engine-type</label>
+                    <input type="text" id="engine-type_update"
+                        class="w-50 px-3 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500" />
+                </div>
+
+                <button type="button"
+                    class="w-29 h-9 mt-8 bg-blue-600 text-white py-2 rounded hover:bg-blue-700 transition duration-200"
+                    onclick="obj.update()">
+                    update
+                </button>
+
+
+            </form>
+        </div>
+
+
+        <div class="info_table my-20 flex justify-center w-100vh">
+            <table class="table-fixed border-collapse  border-gray-400 w-230">
+                <thead>
+                    <tr class="">
+                        <th class="border p-3">SL.NO:</th>
+                        <th class="border p-3">Brand</th>
+                        <th class="border p-3">Model</th>
+                        <th class="border p-3">year</th>
+                        <th class="border p-3">Engine-Type</th>
+                    </tr>
+                </thead>
+                <tbody id="information">
+
+                </tbody>
+            </table>
+        </div>
+    </section>
+</body>
+
+<script src="./general.js"></script>
+
+</html>

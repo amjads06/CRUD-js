@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .active {
+            text-decoration: underline;
+            color: rgb(229, 229, 25);
+        }
+        a:hover{
+            color: rgb(209, 209, 27);
+        }
+
+     
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav
+            class="bg-linear-to-r from-sky-500 via-gray-800 to-indigo-900 flex flex-row  w-100% h-20 align-center items-center justify-center gap-50 text-white text-xl">
+            <a href="" class="active">
+                <h1>View</h1>
+            </a>
+            <a href="./update.html" class="">
+                <h1>update</h1>
+            </a>
+        </nav>
+    </header>
+
+    <section class="mt-15 ml-10">
+        <h1 class="text-4xl font-mono font-semibold ">Vehicles For Sale:</h1>
+
+        <div class="info_table mt-10 flex justify-center w-100vh">
+            <table class="table-fixed border-collapse border border-gray-400 w-230">
+                <thead>
+                    <tr class="">
+                        <th class="border p-3">SL.NO:</th>
+                        <th class="border p-3">Brand</th>
+                        <th class="border p-3">Model</th>
+                        <th class="border p-3">year</th>
+                        <th class="border p-3">Engine-Type</th>
+                    </tr>
+                </thead>
+                <tbody id="info">
+                    
+                </tbody>
+            </table>
+        </div>
+    </section>
+</body>
+
+<script src="./general.js"></script>
+
+</html>
